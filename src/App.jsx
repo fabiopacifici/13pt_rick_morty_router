@@ -24,13 +24,9 @@ function App() {
             <Route path="/docs" Component={DocsPage} />
             <Route path="*" element={<NotFound />} />
           </Route>
-
-
-
         <Route Component={AdminLayout}>
             <Route path="/admin" Component={AdminHomePage} />
         </Route>
-
         </Routes>
       </BrowserRouter>
     </>
