@@ -7,7 +7,7 @@ export default function GuestsLayout() {
   return (
     <>
       <AppHeader />
-      <main>
+      <main className="min-vh-100 pb-5">
         <Outlet />
       </main>
       <AppFooter />
